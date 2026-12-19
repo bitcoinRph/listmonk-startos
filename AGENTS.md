@@ -6,6 +6,14 @@ Develop it inside a StartOS packaging workspace created by `start-cli s9pk init-
 
 Keep `README.md` (technical reference) and `instructions.md` (end-user docs) in sync with your changes.
 
+## Commands
+
+```bash
+npm ci && npm run check && npm test   # StartOS package and its tests
+```
+
+CI builds and signs the `.s9pk`. A local `make` needs a packaging workspace, which cloud sessions do not have.
+
 ## This repo
 
 - **This is a fork of upstream listmonk, repurposed.** The default `master` branch holds the wrapper; the Go/Vue source was removed. The legacy `startos-package` branch is retained. The package runs the published upstream image and never builds listmonk from source.

@@ -6,6 +6,8 @@
 
 ## Getting set up
 
+This package needs StartOS 0.4.3 or later.
+
 1. Start listmonk and open the **Web UI** address. On the first visit, Listmonk asks you to create the super-admin account. Save that password in your password manager. StartOS does not generate, store, or display it.
 2. Go to **Settings > General** and set **Root URL** to the address subscribers will use (for example `https://news.example.com`). Links in emails, opt-in confirmations, and unsubscribe links are built from this value, so it must be an address the public can reach.
 3. Go to **Settings > SMTP** and add the mail server that will send your campaigns. Use **Test connection** before you save.

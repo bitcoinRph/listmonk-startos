@@ -8,19 +8,7 @@
     "test:template-preview": "node scripts/verify-template-preview.mjs"
   },
   "dependencies": {
-    "@start9labs/start-sdk": "2.0.9"
-  },
-  "devDependencies": {
-    "@types/node": "^22.19.0",
-    "@vercel/ncc": "^0.38.4",
-    "prettier": "^3.7.4",
-    "typescript": "^6.0.3"
-  },
-  "prettier": {
-    "trailingComma": "all",
-    "tabWidth": 2,
-    "semi": false,
-    "singleQuote": true
+    "@start9labs/start-sdk": "5.0.1"
   },
   "overrides": {
     "@start9labs/start-sdk": "$@start9labs/start-sdk"

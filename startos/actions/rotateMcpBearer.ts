@@ -44,6 +44,7 @@ export const rotateMcpBearer = sdk.Action.withoutInput(
           masked: false,
           copyable: false,
           qr: false,
+          launchable: false,
         },
       }
     }),

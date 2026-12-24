@@ -4,7 +4,7 @@ import { sdk } from '../sdk'
 // Package-owned state. Lives at the root of the main volume, outside the
 // uploads/ subpath listmonk serves, so the database password is never publicly
 // reachable.
-const shape = z.object({
+const shape = z.looseObject({
   postgresPassword: z.string().optional().catch(undefined),
 })
 

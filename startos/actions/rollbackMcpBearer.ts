@@ -39,6 +39,7 @@ export const rollbackMcpBearer = sdk.Action.withoutInput(
           masked: false,
           copyable: false,
           qr: false,
+          launchable: false,
         },
       }
     }),

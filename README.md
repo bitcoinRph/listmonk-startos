@@ -109,4 +109,6 @@ npm test
 make            # x86_64 and aarch64 .s9pk
 ```
 
+The package uses `@start9labs/start-sdk` 5.0.1, which supplies TypeScript, Prettier and ncc. It needs StartOS 0.4.3 or later.
+
 CI: `.github/workflows/build.yml` runs the type-check and MCP integration tests before using Start9's shared workflow to build x86_64 and aarch64 artifacts. It runs on pull requests and pushes to `master` or `startos-package`. No production signing key is used for these test artifacts.

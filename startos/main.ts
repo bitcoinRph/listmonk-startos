@@ -26,7 +26,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     effects,
     { imageId: 'postgres' },
     sdk.Mounts.of().mountVolume({
-      volumeId: 'db',
+      volume: sdk.volumes.db,
       subpath: null,
       mountpoint: pgMountpoint,
       readonly: false,
@@ -38,7 +38,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     effects,
     { imageId: 'listmonk' },
     sdk.Mounts.of().mountVolume({
-      volumeId: 'main',
+      volume: sdk.volumes.main,
       subpath: 'uploads',
       mountpoint: uploadsDir,
       readonly: false,
@@ -50,7 +50,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     effects,
     { imageId: 'mcp' },
     sdk.Mounts.of().mountVolume({
-      volumeId: 'mcp',
+      volume: sdk.volumes.mcp,
       subpath: null,
       mountpoint: mcpMountpoint,
       readonly: false,
@@ -62,7 +62,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     effects,
     { imageId: 'mcp' },
     sdk.Mounts.of().mountVolume({
-      volumeId: 'mcp',
+      volume: sdk.volumes.mcp,
       subpath: null,
       mountpoint: mcpMountpoint,
       readonly: true,

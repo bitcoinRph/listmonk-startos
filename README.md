@@ -111,4 +111,4 @@ make            # x86_64 and aarch64 .s9pk
 
 The package uses `@start9labs/start-sdk` 5.0.1, which supplies TypeScript, Prettier and ncc. It needs StartOS 0.4.3 or later.
 
-CI: `.github/workflows/build.yml` runs the type-check and MCP integration tests before using Start9's shared workflow to build x86_64 and aarch64 artifacts. It runs on pull requests and pushes to `master` or `startos-package`. No production signing key is used for these test artifacts.
+CI: `.github/workflows/build.yml` runs the type-check, the tests (including the MCP integration test), the release-script tests and `actionlint`. It runs on pull requests and on pushes to `master` or `startos-package`, and it builds no package. `.github/workflows/release.yml` runs on every push to `master`. It calls `build.yml`, then builds the x86_64 and aarch64 packages natively with a new signing key for each run, and publishes them as a GitHub release.
